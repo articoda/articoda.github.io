@@ -1,4 +1,74 @@
 {
-  "generated_at": "2026-12-02T04:10:57.962322+00:00",
-  "papers": []
+  "generated_at": "2026-12-03T08:50:04.441686+00:00",
+  "papers": [
+    {
+      "title": "$\\mathcal{N}=2$ Instantons at Large $N$",
+      "authors": [
+        "M. Billo",
+        "L. De Lillo",
+        "M. Frau",
+        "F. Galvagno",
+        "A. Lerda",
+        "P. Vallarino"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.02647v1",
+      "published": "2026-12-01T19:25:14Z"
+    },
+    {
+      "title": "Exact Green's Function of a Charged Proca Field in a Constant Magnetic Background",
+      "authors": [
+        "Emerson B. S. Corrêa",
+        "Manuel E. M. Cancino",
+        "Angel Sánchez"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.01777v1",
+      "published": "2026-12-01T13:23:54Z"
+    },
+    {
+      "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
+      "authors": [
+        "Freddy Cachazo",
+        "Hannah Day"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.04184v1",
+      "published": "2026-12-02T17:11:11Z"
+    },
+    {
+      "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
+      "authors": [
+        "Philip Boyle Smith",
+        "Marco Caramanti",
+        "Gabriel Cuomo",
+        "Michele Tortora",
+        "Yifan Wang"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el"
+      ],
+      "link": "https://arxiv.org/abs/2612.04305v1",
+      "published": "2026-12-02T18:38:52Z"
+    },
+    {
+      "title": "Two-loop bosonic electroweak corrections and the complete double-virtual hard function for $u\\bar{u}\\toμ^+μ^-$",
+      "authors": [
+        "Johann Usovitsch"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.01580v1",
+      "published": "2026-12-01T11:32:52Z"
+    }
+  ]
 }
