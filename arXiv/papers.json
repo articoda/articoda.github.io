@@ -1,47 +1,6 @@
 {
-  "generated_at": "2026-12-03T08:50:04.441686+00:00",
+  "generated_at": "2026-12-04T15:45:46.280404+00:00",
   "papers": [
-    {
-      "title": "$\\mathcal{N}=2$ Instantons at Large $N$",
-      "authors": [
-        "M. Billo",
-        "L. De Lillo",
-        "M. Frau",
-        "F. Galvagno",
-        "A. Lerda",
-        "P. Vallarino"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.02647v1",
-      "published": "2026-12-01T19:25:14Z"
-    },
-    {
-      "title": "Exact Green's Function of a Charged Proca Field in a Constant Magnetic Background",
-      "authors": [
-        "Emerson B. S. Corrêa",
-        "Manuel E. M. Cancino",
-        "Angel Sánchez"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.01777v1",
-      "published": "2026-12-01T13:23:54Z"
-    },
-    {
-      "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
-      "authors": [
-        "Freddy Cachazo",
-        "Hannah Day"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.04184v1",
-      "published": "2026-12-02T17:11:11Z"
-    },
     {
       "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
       "authors": [
@@ -59,16 +18,55 @@
       "published": "2026-12-02T18:38:52Z"
     },
     {
-      "title": "Two-loop bosonic electroweak corrections and the complete double-virtual hard function for $u\\bar{u}\\toμ^+μ^-$",
+      "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
       "authors": [
-        "Johann Usovitsch"
+        "Freddy Cachazo",
+        "Hannah Day"
       ],
       "categories": [
-        "hep-ph",
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.01580v1",
-      "published": "2026-12-01T11:32:52Z"
+      "link": "https://arxiv.org/abs/2612.04184v1",
+      "published": "2026-12-02T17:11:11Z"
+    },
+    {
+      "title": "The Discovery of the Gluon",
+      "authors": [
+        "John Ellis"
+      ],
+      "categories": [
+        "hep-ex",
+        "hep-ph",
+        "physics.hist-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.04547v1",
+      "published": "2026-12-02T19:31:12Z"
+    },
+    {
+      "title": "Construction and integration of two-loop local subtraction counterterms for $q\\bar{q}\\to γ^*γ^*$",
+      "authors": [
+        "John M. Campbell",
+        "R. Keith Ellis",
+        "Rayan Haindl"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.06117v1",
+      "published": "2026-12-03T17:28:09Z"
+    },
+    {
+      "title": "From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity",
+      "authors": [
+        "Pierre Vanhove"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.06116v1",
+      "published": "2026-12-03T17:27:47Z"
     }
   ]
 }
