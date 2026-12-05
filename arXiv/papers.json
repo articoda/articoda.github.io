@@ -1,47 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:45:46.280404+00:00",
+  "generated_at": "2026-12-05T16:14:14.005371+00:00",
   "papers": [
-    {
-      "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
-      "authors": [
-        "Philip Boyle Smith",
-        "Marco Caramanti",
-        "Gabriel Cuomo",
-        "Michele Tortora",
-        "Yifan Wang"
-      ],
-      "categories": [
-        "hep-th",
-        "cond-mat.str-el"
-      ],
-      "link": "https://arxiv.org/abs/2612.04305v1",
-      "published": "2026-12-02T18:38:52Z"
-    },
-    {
-      "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
-      "authors": [
-        "Freddy Cachazo",
-        "Hannah Day"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.04184v1",
-      "published": "2026-12-02T17:11:11Z"
-    },
-    {
-      "title": "The Discovery of the Gluon",
-      "authors": [
-        "John Ellis"
-      ],
-      "categories": [
-        "hep-ex",
-        "hep-ph",
-        "physics.hist-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.04547v1",
-      "published": "2026-12-02T19:31:12Z"
-    },
     {
       "title": "Construction and integration of two-loop local subtraction counterterms for $q\\bar{q}\\to γ^*γ^*$",
       "authors": [
