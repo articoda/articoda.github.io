@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-07T20:38:44.590341+00:00",
+  "generated_at": "2026-12-08T19:25:07.640256+00:00",
   "papers": [
+    {
+      "title": "Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients",
+      "authors": [
+        "Manosch Bär",
+        "Bakar Chargeishvili",
+        "Gudrun Heinrich"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.11206v1",
+      "published": "2026-12-07T14:40:36Z"
+    },
     {
       "title": "AdS Virasoro-Shapiro from the Worldsheet",
       "authors": [
@@ -12,6 +25,20 @@
       ],
       "link": "https://arxiv.org/abs/2612.07797v1",
       "published": "2026-12-04T16:48:52Z"
+    },
+    {
+      "title": "Twin stars with a spin condensate",
+      "authors": [
+        "William R. Tavares",
+        "Pedro Costa",
+        "Constança Providência"
+      ],
+      "categories": [
+        "hep-ph",
+        "nucl-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.09944v1",
+      "published": "2026-12-06T18:41:59Z"
     },
     {
       "title": "Resonance-HEFT complementarity with triboson final states",
@@ -29,30 +56,71 @@
       "published": "2026-12-04T17:53:15Z"
     },
     {
-      "title": "Construction and integration of two-loop local subtraction counterterms for $q\\bar{q}\\to γ^*γ^*$",
+      "title": "Diffractive production of Mueller - Navelet jets at the Large Hadron Collider",
       "authors": [
-        "John M. Campbell",
-        "R. Keith Ellis",
-        "Rayan Haindl"
+        "João Bulhões",
+        "Francesco G. Celiberto",
+        "Victor P. Goncalves"
       ],
       "categories": [
-        "hep-ph"
+        "hep-ph",
+        "hep-ex"
       ],
-      "link": "https://arxiv.org/abs/2612.06117v1",
-      "published": "2026-12-03T17:28:09Z"
+      "link": "https://arxiv.org/abs/2612.09700v1",
+      "published": "2026-12-06T13:03:21Z"
     },
     {
-      "title": "From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity",
+      "title": "Cusp Sum Rules in CFTs with Line Defects",
       "authors": [
-        "Pierre Vanhove"
+        "Yagmur Erhan",
+        "Simone Giombi",
+        "Anurag Pendse"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.09858v1",
+      "published": "2026-12-06T16:34:40Z"
+    },
+    {
+      "title": "Analytical Tensor RG studies for Nonlinear Sigma Model in Two Dimensions: First Steps",
+      "authors": [
+        "Giovanni Rizi",
+        "Slava Rychkov"
       ],
       "categories": [
         "hep-th",
-        "gr-qc",
-        "hep-ph"
+        "cond-mat.stat-mech",
+        "math-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.06116v1",
-      "published": "2026-12-03T17:27:47Z"
+      "link": "https://arxiv.org/abs/2612.09847v1",
+      "published": "2026-12-06T16:13:31Z"
+    },
+    {
+      "title": "Genus-one mass shift of heavy type IIA string states from quantum M2 brane",
+      "authors": [
+        "Arkady A. Tseytlin"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.09610v1",
+      "published": "2026-12-06T10:49:42Z"
+    },
+    {
+      "title": "Higher-Order Corrections to the Quark Effective Weak Mixing Angle",
+      "authors": [
+        "Tanmoy Pati",
+        "Narayan Rana",
+        "Alessandro Vicini"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.11294v1",
+      "published": "2026-12-07T15:24:05Z"
     }
   ]
 }
