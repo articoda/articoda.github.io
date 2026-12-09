@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:25:07.640256+00:00",
+  "generated_at": "2026-12-09T22:13:37.323050+00:00",
   "papers": [
     {
       "title": "Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients",
@@ -15,97 +15,94 @@
       "published": "2026-12-07T14:40:36Z"
     },
     {
-      "title": "AdS Virasoro-Shapiro from the Worldsheet",
+      "title": "Thermal Current Correlators: From OPE to Conductivity",
       "authors": [
-        "Luis F. Alday",
-        "Tobias Hansen"
+        "Deniz N. Bozkurt",
+        "Waltraut Knop",
+        "Elli Pomoni"
       ],
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.07797v1",
-      "published": "2026-12-04T16:48:52Z"
+      "link": "https://arxiv.org/abs/2612.13596v1",
+      "published": "2026-12-08T17:56:22Z"
     },
     {
-      "title": "Twin stars with a spin condensate",
+      "title": "Substitution Decomposition Trees, Z-Integrals, and the Planar Packing Problem",
       "authors": [
-        "William R. Tavares",
-        "Pedro Costa",
-        "Constança Providência"
+        "Freddy Cachazo",
+        "Matteus Froese",
+        "Bruno Giménez Umbert",
+        "Rowan Yeats"
+      ],
+      "categories": [
+        "hep-th",
+        "math.CO"
+      ],
+      "link": "https://arxiv.org/abs/2612.13463v1",
+      "published": "2026-12-08T16:24:19Z"
+    },
+    {
+      "title": "Interference effects in MSSM Higgs boson searches at high $\\tan β$",
+      "authors": [
+        "Abdelhak Djouadi",
+        "John Ellis"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.13353v1",
+      "published": "2026-12-08T15:18:03Z"
+    },
+    {
+      "title": "Exact Gravitational Bremsstrahlung of a High-Energy Massless--Massive Particle Collision",
+      "authors": [
+        "Lara Bohnenblust",
+        "Carl Jordan Eriksen",
+        "Jitze Hoogeveen",
+        "Gustav Uhre Jakobsen",
+        "Jan Plefka"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "link": "https://arxiv.org/abs/2612.11900v1",
+      "published": "2026-12-07T19:00:04Z"
+    },
+    {
+      "title": "Singlet-octet transitions of heavy quark-antiquark pairs in the evolving glasma",
+      "authors": [
+        "Binu Muraleedharan Nair",
+        "Gabriele Parisi",
+        "Joerg Aichelin",
+        "Pol Bernard Gossiaux",
+        "Vincenzo Greco",
+        "Marco Ruggieri"
       ],
       "categories": [
         "hep-ph",
+        "hep-th",
         "nucl-th"
       ],
-      "link": "https://arxiv.org/abs/2612.09944v1",
-      "published": "2026-12-06T18:41:59Z"
+      "link": "https://arxiv.org/abs/2612.13167v1",
+      "published": "2026-12-08T13:27:32Z"
     },
     {
-      "title": "Resonance-HEFT complementarity with triboson final states",
+      "title": "3d CFT Bootstrap with Parity Violation",
       "authors": [
-        "Anisha",
-        "Christoph Englert",
-        "Karim Kandeel",
-        "Alexander Oh"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.07879v1",
-      "published": "2026-12-04T17:53:15Z"
-    },
-    {
-      "title": "Diffractive production of Mueller - Navelet jets at the Large Hadron Collider",
-      "authors": [
-        "João Bulhões",
-        "Francesco G. Celiberto",
-        "Victor P. Goncalves"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.09700v1",
-      "published": "2026-12-06T13:03:21Z"
-    },
-    {
-      "title": "Cusp Sum Rules in CFTs with Line Defects",
-      "authors": [
-        "Yagmur Erhan",
-        "Simone Giombi",
-        "Anurag Pendse"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.09858v1",
-      "published": "2026-12-06T16:34:40Z"
-    },
-    {
-      "title": "Analytical Tensor RG studies for Nonlinear Sigma Model in Two Dimensions: First Steps",
-      "authors": [
-        "Giovanni Rizi",
-        "Slava Rychkov"
+        "Naveen Balaji Umasankar",
+        "Matthew S. Mitchell",
+        "David Poland"
       ],
       "categories": [
         "hep-th",
         "cond-mat.stat-mech",
+        "hep-lat",
         "math-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.09847v1",
-      "published": "2026-12-06T16:13:31Z"
-    },
-    {
-      "title": "Genus-one mass shift of heavy type IIA string states from quantum M2 brane",
-      "authors": [
-        "Arkady A. Tseytlin"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.09610v1",
-      "published": "2026-12-06T10:49:42Z"
+      "link": "https://arxiv.org/abs/2612.11890v1",
+      "published": "2026-12-07T19:00:01Z"
     },
     {
       "title": "Higher-Order Corrections to the Quark Effective Weak Mixing Angle",
