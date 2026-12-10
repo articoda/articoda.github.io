@@ -1,18 +1,37 @@
 {
-  "generated_at": "2026-12-09T22:13:37.323050+00:00",
+  "generated_at": "2026-12-10T23:53:02.059258+00:00",
   "papers": [
     {
-      "title": "Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients",
+      "title": "The C-parameter in $e^+e^-$ at N$^4$LL+$O(α_s^3)$",
       "authors": [
-        "Manosch Bär",
-        "Bakar Chargeishvili",
-        "Gudrun Heinrich"
+        "Samuel Abreu",
+        "Luca Buonocore",
+        "Emmet P. Byrne",
+        "Julian Y. Eicher",
+        "Jonathan R. Gaunt",
+        "Matteo Marcoli",
+        "Pier Francesco Monni"
       ],
       "categories": [
-        "hep-ph"
+        "hep-ph",
+        "hep-ex"
       ],
-      "link": "https://arxiv.org/abs/2612.11206v1",
-      "published": "2026-12-07T14:40:36Z"
+      "link": "https://arxiv.org/abs/2612.15376v1",
+      "published": "2026-12-09T17:50:58Z"
+    },
+    {
+      "title": "Scalar-fermion correlators across dimensions",
+      "authors": [
+        "Julien Barrat",
+        "Ilija Burić",
+        "Philine van Vliet",
+        "Volker Schomerus"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.13840v1",
+      "published": "2026-12-08T19:00:13Z"
     },
     {
       "title": "Thermal Current Correlators: From OPE to Conductivity",
@@ -55,20 +74,18 @@
       "published": "2026-12-08T15:18:03Z"
     },
     {
-      "title": "Exact Gravitational Bremsstrahlung of a High-Energy Massless--Massive Particle Collision",
+      "title": "Quantum geometry as its own coarse graining: a reduced LQG cosmological model",
       "authors": [
-        "Lara Bohnenblust",
-        "Carl Jordan Eriksen",
-        "Jitze Hoogeveen",
-        "Gustav Uhre Jakobsen",
-        "Jan Plefka"
+        "Renata Ferrero",
+        "Muxin Han",
+        "Hongguang Liu"
       ],
       "categories": [
-        "hep-th",
-        "gr-qc"
+        "gr-qc",
+        "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.11900v1",
-      "published": "2026-12-07T19:00:04Z"
+      "link": "https://arxiv.org/abs/2612.15116v1",
+      "published": "2026-12-09T15:08:03Z"
     },
     {
       "title": "Singlet-octet transitions of heavy quark-antiquark pairs in the evolving glasma",
@@ -89,35 +106,17 @@
       "published": "2026-12-08T13:27:32Z"
     },
     {
-      "title": "3d CFT Bootstrap with Parity Violation",
+      "title": "MC@NLO matching to Pythia8 with local recoil: a proof of concept for t-channel single-top production",
       "authors": [
-        "Naveen Balaji Umasankar",
-        "Matthew S. Mitchell",
-        "David Poland"
-      ],
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech",
-        "hep-lat",
-        "math-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.11890v1",
-      "published": "2026-12-07T19:00:01Z"
-    },
-    {
-      "title": "Higher-Order Corrections to the Quark Effective Weak Mixing Angle",
-      "authors": [
-        "Tanmoy Pati",
-        "Narayan Rana",
-        "Alessandro Vicini"
+        "Rikkert Frederix",
+        "Paolo Torrielli"
       ],
       "categories": [
         "hep-ph",
-        "hep-ex",
-        "hep-th"
+        "hep-ex"
       ],
-      "link": "https://arxiv.org/abs/2612.11294v1",
-      "published": "2026-12-07T15:24:05Z"
+      "link": "https://arxiv.org/abs/2612.15090v1",
+      "published": "2026-12-09T14:50:26Z"
     }
   ]
 }
