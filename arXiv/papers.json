@@ -1,122 +1,46 @@
 {
-  "generated_at": "2026-12-10T23:53:02.059258+00:00",
+  "generated_at": "2026-12-12T00:18:44.434296+00:00",
   "papers": [
     {
-      "title": "The C-parameter in $e^+e^-$ at N$^4$LL+$O(α_s^3)$",
+      "title": "Giant graviton expansions with Wilson lines: the Schur index and the Neumann half-index",
       "authors": [
-        "Samuel Abreu",
-        "Luca Buonocore",
-        "Emmet P. Byrne",
-        "Julian Y. Eicher",
-        "Jonathan R. Gaunt",
-        "Matteo Marcoli",
-        "Pier Francesco Monni"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.15376v1",
-      "published": "2026-12-09T17:50:58Z"
-    },
-    {
-      "title": "Scalar-fermion correlators across dimensions",
-      "authors": [
-        "Julien Barrat",
-        "Ilija Burić",
-        "Philine van Vliet",
-        "Volker Schomerus"
+        "Eleonora Alfinito",
+        "Matteo Beccaria"
       ],
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.13840v1",
-      "published": "2026-12-08T19:00:13Z"
+      "link": "https://arxiv.org/abs/2612.16861v1",
+      "published": "2026-12-10T14:48:31Z"
     },
     {
-      "title": "Thermal Current Correlators: From OPE to Conductivity",
+      "title": "The Seven-Loop Six-Gluon NMHV Amplitude in Planar ${\\cal N}=4$ Super-Yang-Mills Theory",
       "authors": [
-        "Deniz N. Bozkurt",
-        "Waltraut Knop",
-        "Elli Pomoni"
+        "Lance J. Dixon",
+        "Falko Dulat"
       ],
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.13596v1",
-      "published": "2026-12-08T17:56:22Z"
+      "link": "https://arxiv.org/abs/2612.16365v1",
+      "published": "2026-12-10T08:49:41Z"
     },
     {
-      "title": "Substitution Decomposition Trees, Z-Integrals, and the Planar Packing Problem",
+      "title": "Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum",
       "authors": [
-        "Freddy Cachazo",
-        "Matteus Froese",
-        "Bruno Giménez Umbert",
-        "Rowan Yeats"
+        "Jianhao Wu",
+        "Tsang Keung Chan",
+        "Samuel Lange",
+        "Haina Huang"
       ],
       "categories": [
-        "hep-th",
-        "math.CO"
-      ],
-      "link": "https://arxiv.org/abs/2612.13463v1",
-      "published": "2026-12-08T16:24:19Z"
-    },
-    {
-      "title": "Interference effects in MSSM Higgs boson searches at high $\\tan β$",
-      "authors": [
-        "Abdelhak Djouadi",
-        "John Ellis"
-      ],
-      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "gr-qc",
         "hep-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.13353v1",
-      "published": "2026-12-08T15:18:03Z"
-    },
-    {
-      "title": "Quantum geometry as its own coarse graining: a reduced LQG cosmological model",
-      "authors": [
-        "Renata Ferrero",
-        "Muxin Han",
-        "Hongguang Liu"
-      ],
-      "categories": [
-        "gr-qc",
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.15116v1",
-      "published": "2026-12-09T15:08:03Z"
-    },
-    {
-      "title": "Singlet-octet transitions of heavy quark-antiquark pairs in the evolving glasma",
-      "authors": [
-        "Binu Muraleedharan Nair",
-        "Gabriele Parisi",
-        "Joerg Aichelin",
-        "Pol Bernard Gossiaux",
-        "Vincenzo Greco",
-        "Marco Ruggieri"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-th",
-        "nucl-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.13167v1",
-      "published": "2026-12-08T13:27:32Z"
-    },
-    {
-      "title": "MC@NLO matching to Pythia8 with local recoil: a proof of concept for t-channel single-top production",
-      "authors": [
-        "Rikkert Frederix",
-        "Paolo Torrielli"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.15090v1",
-      "published": "2026-12-09T14:50:26Z"
+      "link": "https://arxiv.org/abs/2612.16183v1",
+      "published": "2026-12-10T06:06:34Z"
     }
   ]
 }
