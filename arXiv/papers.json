@@ -1,4 +1,92 @@
 {
-  "generated_at": "2026-12-13T22:42:48.917421+00:00",
-  "papers": []
+  "generated_at": "2026-12-15T03:22:05.031597+00:00",
+  "papers": [
+    {
+      "title": "Global fit analysis of neutrino oscillations in the JUNO era",
+      "authors": [
+        "M. Beccaria",
+        "D. V. Forero",
+        "P. Martínez-Miravé",
+        "C. A. Ternes",
+        "M. Tórtola",
+        "J. W. F. Valle"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO",
+        "hep-ex"
+      ],
+      "link": "https://arxiv.org/abs/2612.18488v1",
+      "published": "2026-12-11T13:26:18Z"
+    },
+    {
+      "title": "All-order motivic solutions to the Fishnet Quantum Spectral Curve via Knizhnik--Zamolodchikov equations and the single-valuedness of the spectrum",
+      "authors": [
+        "Mehregan Doroudiani",
+        "Ömer Gürdoğan",
+        "Julius Julius"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.19008v1",
+      "published": "2026-12-11T18:54:31Z"
+    },
+    {
+      "title": "Stringy Reggeons and High Energy Scattering",
+      "authors": [
+        "Chiara Cantoni",
+        "Shota Komatsu",
+        "Ji Hoon Lee"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.19011v1",
+      "published": "2026-12-11T18:54:52Z"
+    },
+    {
+      "title": "Operator mixing in gravitational multipole renormalization",
+      "authors": [
+        "Gabriel Luz Almeida",
+        "Alan Müller",
+        "Stefano Foffa",
+        "Riccardo Sturani"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.18496v1",
+      "published": "2026-12-11T13:31:59Z"
+    },
+    {
+      "title": "Scattering gravitational waveform at $G^4$ order in the small-velocity expansion",
+      "authors": [
+        "Giacomo Brunello",
+        "Stefano De Angelis",
+        "David A. Kosower",
+        "Radu Roiban",
+        "Fei Teng"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "link": "https://arxiv.org/abs/2612.18886v1",
+      "published": "2026-12-11T17:31:33Z"
+    },
+    {
+      "title": "Summing up superstring scattering",
+      "authors": [
+        "Lorenz Eberhardt",
+        "Sebastian Mizera"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.19003v1",
+      "published": "2026-12-11T18:51:43Z"
+    }
+  ]
 }
