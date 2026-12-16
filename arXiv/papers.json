@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:52:24.326795+00:00",
+  "generated_at": "2026-12-16T17:51:50.808218+00:00",
   "papers": [
     {
       "title": "Electroweak phase transition in the presence of a two-component Dark Matter",
@@ -43,6 +43,19 @@
       ],
       "link": "https://arxiv.org/abs/2612.22853v1",
       "published": "2026-12-14T18:26:43Z"
+    },
+    {
+      "title": "Single-valued iterated K3 integrals and double-copy of spectra in lower-dimensional Fishnet Theories",
+      "authors": [
+        "Mehregan Doroudiani",
+        "Ömer Gürdoğan",
+        "Julius Julius"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.25129v1",
+      "published": "2026-12-15T18:56:24Z"
     },
     {
       "title": "Impact of light sterile neutrinos in JUNO and the mass ordering determination",
