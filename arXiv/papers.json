@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:43:28.766962+00:00",
+  "generated_at": "2026-12-19T13:01:07.903212+00:00",
   "papers": [
     {
       "title": "Worldsheet Factorisation and String Scattering in AdS",
@@ -11,19 +11,6 @@
       ],
       "link": "https://arxiv.org/abs/2612.28047v1",
       "published": "2026-12-17T06:57:05Z"
-    },
-    {
-      "title": "Pressure of cold quark matter at four loops",
-      "authors": [
-        "Samuel Abreu",
-        "Maximilian Delto",
-        "Aleksi Kurkela"
-      ],
-      "categories": [
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.26762v1",
-      "published": "2026-12-16T15:16:57Z"
     },
     {
       "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
@@ -62,52 +49,6 @@
       ],
       "link": "https://arxiv.org/abs/2612.29293v1",
       "published": "2026-12-17T18:08:23Z"
-    },
-    {
-      "title": "NuFit 7.0: global analysis of three-flavor neutrino oscillations: robustness or fragility of the mass ordering determination",
-      "authors": [
-        "Ivan Esteban",
-        "M. C. Gonzalez-Garcia",
-        "Michele Maltoni",
-        "Ivan Martinez-Soler",
-        "Joao Paulo Pinheiro",
-        "Thomas Schwetz"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.27390v1",
-      "published": "2026-12-16T19:00:17Z"
-    },
-    {
-      "title": "A first look at the two-loop QCD amplitudes for $t\\bar{t}H$ production in the gluon channel",
-      "authors": [
-        "Alessandro Porcari",
-        "Matteo Becchetti",
-        "Tiziano Peraro",
-        "Simone Zoia"
-      ],
-      "categories": [
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.27112v1",
-      "published": "2026-12-16T18:18:37Z"
-    },
-    {
-      "title": "On-shell Reorganization of Scalar EFT Renormalization",
-      "authors": [
-        "Nathan Wayne Ariston",
-        "Mathieu Giroux",
-        "Daniel McLoughlin",
-        "Sebastian Mizera",
-        "John Staunton"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.27340v1",
-      "published": "2026-12-16T19:00:01Z"
     }
   ]
 }
