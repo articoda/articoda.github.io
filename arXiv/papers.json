@@ -1,4 +1,134 @@
 {
-  "generated_at": "2026-12-20T13:07:42.674354+00:00",
-  "papers": []
+  "generated_at": "2026-12-21T16:44:43.890853+00:00",
+  "papers": [
+    {
+      "title": "Worldsheet Factorisation and String Scattering in AdS",
+      "authors": [
+        "Luis F. Alday"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.28047v1",
+      "published": "2026-12-17T06:57:05Z"
+    },
+    {
+      "title": "Spinor measures and the geometry of odd moduli",
+      "authors": [
+        "Mauricio Corrêa",
+        "Ron Donagi",
+        "Simone Noja"
+      ],
+      "categories": [
+        "math.AG",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.31187v1",
+      "published": "2026-12-18T17:22:09Z"
+    },
+    {
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "authors": [
+        "Davi Bastos Costa",
+        "James Evans",
+        "Chenhao Tan"
+      ],
+      "categories": [
+        "hep-ph",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.27739v1",
+      "published": "2026-12-17T01:36:40Z"
+    },
+    {
+      "title": "AdS Virasoro-Shapiro Order 3: Return of the Integrability",
+      "authors": [
+        "Simon Ekhammar",
+        "Alessandro Georgoudis",
+        "Nikolay Gromov",
+        "Tobias Hansen"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.29535v1",
+      "published": "2026-12-17T19:00:28Z"
+    },
+    {
+      "title": "Building Better Bases for the Amplitude Bootstrap",
+      "authors": [
+        "Haotian Cao",
+        "François Charton",
+        "Kyle Cranmer",
+        "Lance J. Dixon",
+        "Garrett W. Merz",
+        "Julie Pagès",
+        "Matthias Wilhelm"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.29851v1",
+      "published": "2026-12-18T01:18:41Z"
+    },
+    {
+      "title": "Introduction to renormalization group methods in quantum gravity",
+      "authors": [
+        "Renata Ferrero"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "link": "https://arxiv.org/abs/2612.28868v1",
+      "published": "2026-12-17T15:01:48Z"
+    },
+    {
+      "title": "Three-loop soft anomalous dimension of three Maldacena-Wilson line in N=4 super Yang-Mills theory",
+      "authors": [
+        "Johannes M. Henn"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.29293v1",
+      "published": "2026-12-17T18:08:23Z"
+    },
+    {
+      "title": "Spectra and Correlators in the 3d Ising CFT",
+      "authors": [
+        "Cyuan-Han Chang",
+        "Vasiliy Dommes",
+        "Rajeev S. Erramilli",
+        "Petr Kravchuk",
+        "Matthew S. Mitchell",
+        "David Poland",
+        "David Simmons-Duffin"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el"
+      ],
+      "link": "https://arxiv.org/abs/2612.29505v1",
+      "published": "2026-12-17T19:00:01Z"
+    },
+    {
+      "title": "Anatomy of quark-mass power corrections in associated Higgs-boson production with heavy flavours",
+      "authors": [
+        "Christian Biello",
+        "Rhorry Gauld",
+        "Aparna Sankar",
+        "Marius Wiesemann",
+        "Giulia Zanderighi"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex"
+      ],
+      "link": "https://arxiv.org/abs/2612.30882v1",
+      "published": "2026-12-18T14:44:00Z"
+    }
+  ]
 }
