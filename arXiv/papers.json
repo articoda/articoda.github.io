@@ -1,16 +1,40 @@
 {
-  "generated_at": "2026-12-21T16:44:43.890853+00:00",
+  "generated_at": "2026-12-22T14:52:24.459400+00:00",
   "papers": [
     {
-      "title": "Worldsheet Factorisation and String Scattering in AdS",
+      "title": "A general construction of locally finite two-loop amplitudes in massless Quantum Electrodynamics",
       "authors": [
-        "Luis F. Alday"
+        "Charalampos Anastasiou",
+        "Christian Biello",
+        "Andrea Favorito",
+        "Giulio Gambuti",
+        "Roshni Sahoo",
+        "George Sterman"
       ],
       "categories": [
+        "hep-ph",
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.28047v1",
-      "published": "2026-12-17T06:57:05Z"
+      "link": "https://arxiv.org/abs/2612.35220v1",
+      "published": "2026-12-21T16:59:40Z"
+    },
+    {
+      "title": "Yang-Mills and Gravity from Grassmannians",
+      "authors": [
+        "Mattia Arundine",
+        "Daniel Baumann",
+        "Luigi de Gennaro",
+        "Chia-Kai Kuo",
+        "Mang Hei Gordon Lee",
+        "Guilherme L. Pimentel",
+        "Facundo Rost"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "link": "https://arxiv.org/abs/2612.31480v1",
+      "published": "2026-12-18T19:00:01Z"
     },
     {
       "title": "Spinor measures and the geometry of odd moduli",
@@ -27,21 +51,7 @@
       "published": "2026-12-18T17:22:09Z"
     },
     {
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "authors": [
-        "Davi Bastos Costa",
-        "James Evans",
-        "Chenhao Tan"
-      ],
-      "categories": [
-        "hep-ph",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.27739v1",
-      "published": "2026-12-17T01:36:40Z"
-    },
-    {
-      "title": "AdS Virasoro-Shapiro Order 3: Return of the Integrability",
+      "title": "AdS Virasoro-Shapiro Order 4: A New Hope",
       "authors": [
         "Simon Ekhammar",
         "Alessandro Georgoudis",
@@ -49,10 +59,11 @@
         "Tobias Hansen"
       ],
       "categories": [
-        "hep-th"
+        "hep-th",
+        "math-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.29535v1",
-      "published": "2026-12-17T19:00:28Z"
+      "link": "https://arxiv.org/abs/2612.35480v1",
+      "published": "2026-12-21T18:50:47Z"
     },
     {
       "title": "Building Better Bases for the Amplitude Bootstrap",
@@ -73,46 +84,137 @@
       "published": "2026-12-18T01:18:41Z"
     },
     {
-      "title": "Introduction to renormalization group methods in quantum gravity",
+      "title": "From Light Seeds to Quasars via Little Red Dots",
       "authors": [
-        "Renata Ferrero"
+        "Juan Urrutia",
+        "Malcolm Fairbairn",
+        "Ville Vaskonen",
+        "John Ellis"
       ],
       "categories": [
-        "hep-th",
-        "gr-qc"
-      ],
-      "link": "https://arxiv.org/abs/2612.28868v1",
-      "published": "2026-12-17T15:01:48Z"
-    },
-    {
-      "title": "Three-loop soft anomalous dimension of three Maldacena-Wilson line in N=4 super Yang-Mills theory",
-      "authors": [
-        "Johannes M. Henn"
-      ],
-      "categories": [
-        "hep-th",
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE",
         "hep-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.29293v1",
-      "published": "2026-12-17T18:08:23Z"
+      "link": "https://arxiv.org/abs/2612.35148v1",
+      "published": "2026-12-21T16:32:26Z"
     },
     {
-      "title": "Spectra and Correlators in the 3d Ising CFT",
+      "title": "Exact Sum Rules on the Coulomb Branch of $\\mathcal{N}=4$ Super Yang-Mills",
       "authors": [
-        "Cyuan-Han Chang",
-        "Vasiliy Dommes",
-        "Rajeev S. Erramilli",
-        "Petr Kravchuk",
-        "Matthew S. Mitchell",
-        "David Poland",
-        "David Simmons-Duffin"
+        "Bruno Fernandes",
+        "Vasco Gonçalves",
+        "Shota Komatsu"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.35403v1",
+      "published": "2026-12-21T18:19:19Z"
+    },
+    {
+      "title": "Nonlinear Evolution of Cosmological Collider Signals in the Parity-Odd Matter Trispectrum",
+      "authors": [
+        "Philipp Fritsch",
+        "Sha Azyzy",
+        "Drew Jamieson",
+        "Eiichiro Komatsu",
+        "Denis Werth"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.34610v1",
+      "published": "2026-12-21T11:58:40Z"
+    },
+    {
+      "title": "Effective templates: Modeling gluon-fusion Di-Higgs signal in HEFT using the matrix method at the LHC and HL-LHC",
+      "authors": [
+        "Alexandra Carvalho",
+        "Maria Cepeda",
+        "Matheus Coelho",
+        "Flavia de Almeida Dias",
+        "Nicola De Filippis",
+        "Torben Lange",
+        "Silvia Goy Lopez",
+        "Nathan Prouvost",
+        "Marcel Rieger",
+        "Elvira Martin Viscasillas"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex"
+      ],
+      "link": "https://arxiv.org/abs/2612.32273v1",
+      "published": "2026-12-19T15:18:02Z"
+    },
+    {
+      "title": "Subsystem ETH for SU(3) Lattice Gauge Theory on a Plaquette Chain",
+      "authors": [
+        "David Horn",
+        "Clemens Seidl",
+        "Berndt Müller",
+        "Andreas Schäfer",
+        "Xiaojun Yao",
+        "Vincent Chen"
+      ],
+      "categories": [
+        "hep-lat",
+        "cond-mat.stat-mech",
+        "hep-ph",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.34373v1",
+      "published": "2026-12-21T09:27:44Z"
+    },
+    {
+      "title": "Nonlocal quantum field theory approach to a blackbody-radiation crossover in a magnetized pair-photon plasma",
+      "authors": [
+        "Selym Villalba-Chávez",
+        "Leah Folkerts",
+        "Reinhard Alkofer",
+        "Reinhold Egger",
+        "Carsten Müller"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.32495v1",
+      "published": "2026-12-19T18:45:35Z"
+    },
+    {
+      "title": "Symmetry Aware Neural Quantum States for the SU(2) Minimal BMN",
+      "authors": [
+        "Giuseppe Carleo",
+        "Joseph Dominicus Lap",
+        "J. M. Viana Parente Lopes",
+        "José Matos",
+        "Júlio Oliveira",
+        "João Penedones"
       ],
       "categories": [
         "hep-th",
-        "cond-mat.str-el"
+        "cond-mat.dis-nn"
       ],
-      "link": "https://arxiv.org/abs/2612.29505v1",
-      "published": "2026-12-17T19:00:01Z"
+      "link": "https://arxiv.org/abs/2612.31492v1",
+      "published": "2026-12-18T19:00:05Z"
+    },
+    {
+      "title": "Conformal manifolds of $\\mathcal{N}=1$ orbifold theories - Part II: Special loci and the swampland",
+      "authors": [
+        "Fabio Mantegazza",
+        "Elli Pomoni",
+        "Torben Skrzypek",
+        "Timo Weigand"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.31479v1",
+      "published": "2026-12-18T19:00:01Z"
     },
     {
       "title": "Anatomy of quark-mass power corrections in associated Higgs-boson production with heavy flavours",
