@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-23T14:44:06.547296+00:00",
+  "generated_at": "2026-12-24T14:43:49.114644+00:00",
   "papers": [
-    {
-      "title": "A general construction of locally finite two-loop amplitudes in massless Quantum Electrodynamics",
-      "authors": [
-        "Charalampos Anastasiou",
-        "Christian Biello",
-        "Andrea Favorito",
-        "Giulio Gambuti",
-        "Roshni Sahoo",
-        "George Sterman"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.35220v1",
-      "published": "2026-12-21T16:59:40Z"
-    },
     {
       "title": "Back to the chiral Bootstrap",
       "authors": [
@@ -32,86 +15,38 @@
       "published": "2026-12-22T18:50:40Z"
     },
     {
-      "title": "Integrable Quantum Invisibility in Two Dimensions",
+      "title": "Integrability Does Not Melt: Conformal Blocks at Finite Temperature and Beyond",
       "authors": [
-        "Daniele Bielli",
-        "Marco S. Bianchi",
-        "Francisco Correa",
-        "Luís Inzunza"
-      ],
-      "categories": [
-        "hep-th",
-        "math-ph",
-        "nlin.PS",
-        "nlin.SI",
-        "quant-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.35611v1",
-      "published": "2026-12-21T19:00:01Z"
-    },
-    {
-      "title": "AdS Virasoro-Shapiro Order 4: A New Hope",
-      "authors": [
-        "Simon Ekhammar",
-        "Alessandro Georgoudis",
-        "Nikolay Gromov",
-        "Tobias Hansen"
+        "Ilija Burić",
+        "Francesco Mangialardi",
+        "Francesco Russo",
+        "Volker Schomerus"
       ],
       "categories": [
         "hep-th",
         "math-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.35480v1",
-      "published": "2026-12-21T18:50:47Z"
+      "link": "https://arxiv.org/abs/2612.37791v1",
+      "published": "2026-12-22T19:00:03Z"
     },
     {
-      "title": "CoLoRFulNNLO for hadron collisions: integrating the double-unresolved subtraction terms",
+      "title": "QCD at the Extremes 2026 Proceedings",
       "authors": [
-        "Claude Duhr",
-        "Flavio Guadagni",
-        "Pooja Mukherjee",
-        "Gábor Somogyi",
-        "Francesco Tramontano"
+        "H. Jung",
+        "K. Kutak",
+        "N. Raicevic",
+        "J. Ellis",
+        "H. Jung",
+        "A. Kataev",
+        "K. Kutak",
+        "M. Mangano",
+        "P. van Mechelen"
       ],
       "categories": [
         "hep-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.35661v1",
-      "published": "2026-12-21T19:01:41Z"
-    },
-    {
-      "title": "From Light Seeds to Quasars via Little Red Dots",
-      "authors": [
-        "Juan Urrutia",
-        "Malcolm Fairbairn",
-        "Ville Vaskonen",
-        "John Ellis"
-      ],
-      "categories": [
-        "astro-ph.CO",
-        "astro-ph.GA",
-        "astro-ph.HE",
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.35148v1",
-      "published": "2026-12-21T16:32:26Z"
-    },
-    {
-      "title": "The four-loop singlet splitting functions in QCD",
-      "authors": [
-        "Thomas Gehrmann",
-        "Andreas von Manteuffel",
-        "Max Schneider",
-        "Vasily Sotnikov",
-        "Tong-Zhi Yang"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex",
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.35710v1",
-      "published": "2026-12-21T19:27:38Z"
+      "link": "https://arxiv.org/abs/2612.38549v1",
+      "published": "2026-12-23T08:17:55Z"
     },
     {
       "title": "Photon Pair Production at Hadron Colliders at NNLO QCD with Realistic Photon Isolation",
@@ -128,51 +63,37 @@
       "published": "2026-12-22T15:48:46Z"
     },
     {
-      "title": "Quantum Imprints of Higgs and Light-Scalar CP Violation in $t\\bar{t}$ production",
+      "title": "Machine-learning-guided simplification of spinor-helicity expressions",
       "authors": [
-        "Dorival Gonçalves",
-        "André Lessa",
-        "Alberto Navarro"
+        "Gudrun Heinrich",
+        "Yingxuan Xu",
+        "Chenyang Zhang"
       ],
       "categories": [
         "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.35682v1",
-      "published": "2026-12-21T19:07:59Z"
-    },
-    {
-      "title": "Exact Sum Rules on the Coulomb Branch of $\\mathcal{N}=4$ Super Yang-Mills",
-      "authors": [
-        "Bruno Fernandes",
-        "Vasco Gonçalves",
-        "Shota Komatsu"
-      ],
-      "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.35403v1",
-      "published": "2026-12-21T18:19:19Z"
+      "link": "https://arxiv.org/abs/2612.37832v1",
+      "published": "2026-12-22T19:15:04Z"
     },
     {
-      "title": "Nonlinear Evolution of Cosmological Collider Signals in the Parity-Odd Matter Trispectrum",
+      "title": "$Zh$ production in gluon fusion at NLO QCD in SMEFT",
       "authors": [
-        "Philipp Fritsch",
-        "Sha Azyzy",
-        "Drew Jamieson",
-        "Eiichiro Komatsu",
-        "Denis Werth"
+        "Benjamin Campillo",
+        "Ramona Gröber",
+        "Gudrun Heinrich",
+        "Stephen Jones",
+        "Matthias Kerner",
+        "Marco Vitti"
       ],
       "categories": [
-        "astro-ph.CO",
-        "hep-ph",
-        "hep-th"
+        "hep-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.34610v1",
-      "published": "2026-12-21T11:58:40Z"
+      "link": "https://arxiv.org/abs/2612.37825v1",
+      "published": "2026-12-22T19:09:25Z"
     },
     {
-      "title": "Quantum Spectral Curve for Wilson Line Defect CFT in N=4 Super-Yang-Mills",
+      "title": "Quantum Spectral Curve for Generic States of the Wilson Line Defect CFT in N=4 Super-Yang-Mills",
       "authors": [
         "Árpád Hegedűs",
         "Julius Julius",
@@ -181,41 +102,22 @@
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.37661v1",
+      "link": "https://arxiv.org/abs/2612.37661v2",
       "published": "2026-12-22T18:27:49Z"
     },
     {
-      "title": "Subsystem ETH for SU(3) Lattice Gauge Theory on a Plaquette Chain",
+      "title": "A celestial WZW model for loop corrections to soft gluon currents",
       "authors": [
-        "David Horn",
-        "Clemens Seidl",
-        "Berndt Müller",
-        "Andreas Schäfer",
-        "Xiaojun Yao",
-        "Vincent Chen"
-      ],
-      "categories": [
-        "hep-lat",
-        "cond-mat.stat-mech",
-        "hep-ph",
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.34373v1",
-      "published": "2026-12-21T09:27:44Z"
-    },
-    {
-      "title": "Hadron masses from the lattice bootstrap",
-      "authors": [
-        "Andrea Guerrieri",
-        "Alessio Miscioscia",
-        "Leonardo Rastelli"
+        "Lorenzo Magnea",
+        "Gabriel Marin",
+        "Enrico Zunino"
       ],
       "categories": [
         "hep-th",
-        "hep-lat"
+        "hep-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.35624v1",
-      "published": "2026-12-21T19:00:03Z"
+      "link": "https://arxiv.org/abs/2612.39481v1",
+      "published": "2026-12-23T16:43:26Z"
     },
     {
       "title": "Chern-Simons QED$_3$ and QCD$_3$ in a Magnetic Field",
@@ -259,17 +161,6 @@
       ],
       "link": "https://arxiv.org/abs/2612.36776v1",
       "published": "2026-12-22T10:57:42Z"
-    },
-    {
-      "title": "Fast Multiloop Phase-Space Interpolation from Schwinger Parameters",
-      "authors": [
-        "Yingxuan Xu"
-      ],
-      "categories": [
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.35636v1",
-      "published": "2026-12-21T19:00:07Z"
     },
     {
       "title": "Double box integrals with non-trivial geometries for Drell-Yan, Bhabha and Moller scattering",
