@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:37:05.772378+00:00",
+  "generated_at": "2026-12-26T14:01:22.216240+00:00",
   "papers": [
     {
       "title": "Supersymmetric Observables in All $\\mathcal{N}=2$ Superconformal Quivers at All Couplings",
@@ -17,41 +17,6 @@
       "published": "2026-12-24T17:59:32Z"
     },
     {
-      "title": "QCD at the Extremes 2026 Proceedings",
-      "authors": [
-        "H. Jung",
-        "K. Kutak",
-        "N. Raicevic",
-        "J. Ellis",
-        "H. Jung",
-        "A. Kataev",
-        "K. Kutak",
-        "M. Mangano",
-        "P. van Mechelen"
-      ],
-      "categories": [
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.38549v2",
-      "published": "2026-12-23T08:17:55Z"
-    },
-    {
-      "title": "The rho meson must exchange itself",
-      "authors": [
-        "Jan Albert",
-        "Johan Henriksson",
-        "Leonardo Rastelli",
-        "Alessandro Vichi"
-      ],
-      "categories": [
-        "hep-th",
-        "hep-lat",
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.39789v1",
-      "published": "2026-12-23T19:00:01Z"
-    },
-    {
       "title": "The self-consistent rho: vector meson scattering at large $N$",
       "authors": [
         "Jan Albert",
@@ -66,36 +31,6 @@
       ],
       "link": "https://arxiv.org/abs/2612.41357v1",
       "published": "2026-12-24T18:10:36Z"
-    },
-    {
-      "title": "A celestial WZW model for loop corrections to soft gluon currents",
-      "authors": [
-        "Lorenzo Magnea",
-        "Gabriel Marin",
-        "Enrico Zunino"
-      ],
-      "categories": [
-        "hep-th",
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.39481v1",
-      "published": "2026-12-23T16:43:26Z"
-    },
-    {
-      "title": "Some Critical Points on the Method of Regions",
-      "authors": [
-        "Kata Benedek",
-        "Giulio Crisanti",
-        "Franz Herzog",
-        "Sven F. Stawinski",
-        "Emese Ungar"
-      ],
-      "categories": [
-        "hep-th",
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.39906v1",
-      "published": "2026-12-23T19:54:54Z"
     }
   ]
 }
