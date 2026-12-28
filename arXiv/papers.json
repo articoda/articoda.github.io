@@ -1,4 +1,36 @@
 {
-  "generated_at": "2026-12-27T14:19:13.607272+00:00",
-  "papers": []
+  "generated_at": "2026-12-28T17:36:20.854588+00:00",
+  "papers": [
+    {
+      "title": "Supersymmetric Observables in All $\\mathcal{N}=2$ Superconformal Quivers at All Couplings",
+      "authors": [
+        "Carlos Bercini",
+        "Deniz Bozkurt",
+        "Shota Komatsu",
+        "Gabriel Lefundes",
+        "Elli Pomoni"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.41340v1",
+      "published": "2026-12-24T17:59:32Z"
+    },
+    {
+      "title": "The self-consistent rho: vector meson scattering at large $N$",
+      "authors": [
+        "Jan Albert",
+        "Johan Henriksson",
+        "Leonardo Rastelli",
+        "Alessandro Vichi"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat",
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.41357v1",
+      "published": "2026-12-24T18:10:36Z"
+    }
+  ]
 }
