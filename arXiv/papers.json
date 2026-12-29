@@ -1,36 +1,40 @@
 {
-  "generated_at": "2026-12-28T17:36:20.854588+00:00",
+  "generated_at": "2026-12-29T15:41:10.617932+00:00",
   "papers": [
     {
-      "title": "Supersymmetric Observables in All $\\mathcal{N}=2$ Superconformal Quivers at All Couplings",
+      "title": "The Ten-Dimensional $AdS$ Virasoro-Shapiro Amplitude",
       "authors": [
-        "Carlos Bercini",
-        "Deniz Bozkurt",
-        "Shota Komatsu",
-        "Gabriel Lefundes",
-        "Elli Pomoni"
+        "Luis F. Alday",
+        "Nadav Drukker"
       ],
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.41340v1",
-      "published": "2026-12-24T17:59:32Z"
+      "link": "https://arxiv.org/abs/2612.44922v1",
+      "published": "2026-12-28T14:31:30Z"
     },
     {
-      "title": "The self-consistent rho: vector meson scattering at large $N$",
+      "title": "The Spectrum of Strings on $AdS_5\\times S^5$",
       "authors": [
-        "Jan Albert",
-        "Johan Henriksson",
-        "Leonardo Rastelli",
-        "Alessandro Vichi"
+        "Nadav Drukker"
       ],
       "categories": [
-        "hep-th",
-        "hep-lat",
-        "hep-ph"
+        "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.41357v1",
-      "published": "2026-12-24T18:10:36Z"
+      "link": "https://arxiv.org/abs/2612.45004v1",
+      "published": "2026-12-28T15:24:07Z"
+    },
+    {
+      "title": "Giant Gravitons and Ten-Dimensional Conformal Symmetry",
+      "authors": [
+        "Frank Coronado",
+        "Shota Komatsu"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.44933v1",
+      "published": "2026-12-28T14:38:12Z"
     }
   ]
 }
