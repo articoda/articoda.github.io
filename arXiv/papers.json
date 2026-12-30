@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:41:10.617932+00:00",
+  "generated_at": "2026-12-30T14:57:16.759614+00:00",
   "papers": [
     {
       "title": "The Ten-Dimensional $AdS$ Virasoro-Shapiro Amplitude",
@@ -12,6 +12,32 @@
       ],
       "link": "https://arxiv.org/abs/2612.44922v1",
       "published": "2026-12-28T14:31:30Z"
+    },
+    {
+      "title": "AdS$_3\\times \\text{S}^3$ Virasoro-Shapiro amplitudes with mixed NSNS-RR flux",
+      "authors": [
+        "Luis F. Alday",
+        "Shai M. Chester",
+        "Kiarash Naderi",
+        "De-liang Zhong"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.45423v1",
+      "published": "2026-12-28T19:00:03Z"
+    },
+    {
+      "title": "Machine Learning uncovers new regions of Aligned 2HDM parameter space",
+      "authors": [
+        "João A. C. Matos",
+        "João P. Silva"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.45450v1",
+      "published": "2026-12-28T19:06:37Z"
     },
     {
       "title": "The Spectrum of Strings on $AdS_5\\times S^5$",
@@ -35,6 +61,57 @@
       ],
       "link": "https://arxiv.org/abs/2612.44933v1",
       "published": "2026-12-28T14:38:12Z"
+    },
+    {
+      "title": "Entanglement of Black Hole States in Quantum Spin Chains",
+      "authors": [
+        "Emil Hedegaard",
+        "Charlotte Kristjansen",
+        "Konstantin Zarembo"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.46791v1",
+      "published": "2026-12-29T15:25:06Z"
+    },
+    {
+      "title": "DSSYK at infinite Temperature is Dual to the `T Hooft Model: A Proof",
+      "authors": [
+        "Leonard Susskind"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.45765v1",
+      "published": "2026-12-29T01:56:37Z"
+    },
+    {
+      "title": "QCD Corrections to the Off-Shell-Top Induced Charged-Higgs Decay $H^\\pm\\to Wb\\bar b$",
+      "authors": [
+        "Andreas Crivellin",
+        "Xiyuan Gao",
+        "Yingxuan Xu"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.45417v1",
+      "published": "2026-12-28T19:00:02Z"
+    },
+    {
+      "title": "Local Cancellations in Multiloop Amplitudes from Schwinger-Parameter Geometry",
+      "authors": [
+        "Yingxuan Xu"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-th"
+      ],
+      "link": "https://arxiv.org/abs/2612.45428v1",
+      "published": "2026-12-28T19:00:07Z"
     }
   ]
 }
