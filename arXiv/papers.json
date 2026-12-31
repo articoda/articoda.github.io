@@ -1,66 +1,60 @@
 {
-  "generated_at": "2026-12-30T14:57:16.759614+00:00",
+  "generated_at": "2026-12-31T15:09:38.892302+00:00",
   "papers": [
     {
-      "title": "The Ten-Dimensional $AdS$ Virasoro-Shapiro Amplitude",
+      "title": "Green's Functions, Effective Lagrangians, and Landau-Modulated Unruh Signatures in Collinear Electromagnetic Fields",
       "authors": [
-        "Luis F. Alday",
-        "Nadav Drukker"
+        "Emerson B. S. Corrêa",
+        "Conrado E. R. Graff",
+        "Mateus G. Lima"
       ],
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.44922v1",
-      "published": "2026-12-28T14:31:30Z"
+      "link": "https://arxiv.org/abs/2612.47458v1",
+      "published": "2026-12-29T23:04:37Z"
     },
     {
-      "title": "AdS$_3\\times \\text{S}^3$ Virasoro-Shapiro amplitudes with mixed NSNS-RR flux",
+      "title": "The AdS$_3$ Mixed-Flux Quantum Spectral Curve",
       "authors": [
-        "Luis F. Alday",
-        "Shai M. Chester",
-        "Kiarash Naderi",
-        "De-liang Zhong"
+        "Andrea Cavaglià",
+        "Simon Ekhammar",
+        "Nikolay Gromov",
+        "Nicolò Primi",
+        "Bogdan Stefański",
+        "Charles Thull"
       ],
       "categories": [
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.45423v1",
-      "published": "2026-12-28T19:00:03Z"
+      "link": "https://arxiv.org/abs/2612.49092v1",
+      "published": "2026-12-30T18:44:03Z"
     },
     {
-      "title": "Machine Learning uncovers new regions of Aligned 2HDM parameter space",
+      "title": "UNICA: Bootstrapping Feynman Integrals from Differential Equations",
       "authors": [
-        "João A. C. Matos",
-        "João P. Silva"
+        "Johannes M. Henn"
       ],
       "categories": [
-        "hep-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.45450v1",
-      "published": "2026-12-28T19:06:37Z"
-    },
-    {
-      "title": "The Spectrum of Strings on $AdS_5\\times S^5$",
-      "authors": [
-        "Nadav Drukker"
-      ],
-      "categories": [
+        "hep-ph",
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.45004v1",
-      "published": "2026-12-28T15:24:07Z"
+      "link": "https://arxiv.org/abs/2612.49138v1",
+      "published": "2026-12-30T18:56:38Z"
     },
     {
-      "title": "Giant Gravitons and Ten-Dimensional Conformal Symmetry",
+      "title": "Lepton Number Violation in the Type-II Seesaw Model at a Muon Collider",
       "authors": [
-        "Frank Coronado",
-        "Shota Komatsu"
+        "K. S. Babu",
+        "Rahool Kumar Barman",
+        "Dorival Gonçalves"
       ],
       "categories": [
-        "hep-th"
+        "hep-ph",
+        "hep-ex"
       ],
-      "link": "https://arxiv.org/abs/2612.44933v1",
-      "published": "2026-12-28T14:38:12Z"
+      "link": "https://arxiv.org/abs/2612.48922v1",
+      "published": "2026-12-30T17:29:06Z"
     },
     {
       "title": "Entanglement of Black Hole States in Quantum Spin Chains",
@@ -87,31 +81,19 @@
       "published": "2026-12-29T01:56:37Z"
     },
     {
-      "title": "QCD Corrections to the Off-Shell-Top Induced Charged-Higgs Decay $H^\\pm\\to Wb\\bar b$",
+      "title": "Bootstrapping BFSS at finite and infinite $N$",
       "authors": [
-        "Andreas Crivellin",
-        "Xiyuan Gao",
-        "Yingxuan Xu"
+        "Kabir Bajaj",
+        "Vasiliy Dommes",
+        "Henry W. Lin",
+        "David Simmons-Duffin",
+        "Zechuan Zheng"
       ],
       "categories": [
-        "hep-ph",
-        "hep-ex",
         "hep-th"
       ],
-      "link": "https://arxiv.org/abs/2612.45417v1",
-      "published": "2026-12-28T19:00:02Z"
-    },
-    {
-      "title": "Local Cancellations in Multiloop Amplitudes from Schwinger-Parameter Geometry",
-      "authors": [
-        "Yingxuan Xu"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.45428v1",
-      "published": "2026-12-28T19:00:07Z"
+      "link": "https://arxiv.org/abs/2612.47222v1",
+      "published": "2026-12-29T19:00:00Z"
     }
   ]
 }
