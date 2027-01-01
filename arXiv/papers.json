@@ -1,18 +1,20 @@
 {
-  "generated_at": "2026-12-31T15:09:38.892302+00:00",
+  "generated_at": "2027-01-01T15:41:13.611199+00:00",
   "papers": [
     {
-      "title": "Green's Functions, Effective Lagrangians, and Landau-Modulated Unruh Signatures in Collinear Electromagnetic Fields",
+      "title": "AdS/CFT and Holographic Renormalization at Loop Order",
       "authors": [
-        "Emerson B. S. Corrêa",
-        "Conrado E. R. Graff",
-        "Mateus G. Lima"
+        "Ernesto Bianchi",
+        "Iván Muñoz",
+        "Kostas Skenderis"
       ],
       "categories": [
-        "hep-th"
+        "hep-th",
+        "hep-ph",
+        "math-ph"
       ],
-      "link": "https://arxiv.org/abs/2612.47458v1",
-      "published": "2026-12-29T23:04:37Z"
+      "link": "https://arxiv.org/abs/2612.50949v1",
+      "published": "2026-12-31T17:24:30Z"
     },
     {
       "title": "The AdS$_3$ Mixed-Flux Quantum Spectral Curve",
@@ -57,43 +59,18 @@
       "published": "2026-12-30T17:29:06Z"
     },
     {
-      "title": "Entanglement of Black Hole States in Quantum Spin Chains",
+      "title": "Type D accelerating Taub-NUT spacetimes dressed with conformal scalar fields",
       "authors": [
-        "Emil Hedegaard",
-        "Charlotte Kristjansen",
-        "Konstantin Zarembo"
+        "José Barrientos",
+        "Borja Diez",
+        "Keanu Müller"
       ],
       "categories": [
-        "hep-th"
+        "hep-th",
+        "gr-qc"
       ],
-      "link": "https://arxiv.org/abs/2612.46791v1",
-      "published": "2026-12-29T15:25:06Z"
-    },
-    {
-      "title": "DSSYK at infinite Temperature is Dual to the `T Hooft Model: A Proof",
-      "authors": [
-        "Leonard Susskind"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.45765v1",
-      "published": "2026-12-29T01:56:37Z"
-    },
-    {
-      "title": "Bootstrapping BFSS at finite and infinite $N$",
-      "authors": [
-        "Kabir Bajaj",
-        "Vasiliy Dommes",
-        "Henry W. Lin",
-        "David Simmons-Duffin",
-        "Zechuan Zheng"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.47222v1",
-      "published": "2026-12-29T19:00:00Z"
+      "link": "https://arxiv.org/abs/2612.50779v1",
+      "published": "2026-12-31T16:01:36Z"
     }
   ]
 }
