@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:41:13.611199+00:00",
+  "generated_at": "2027-01-02T14:20:01.462123+00:00",
   "papers": [
     {
       "title": "AdS/CFT and Holographic Renormalization at Loop Order",
@@ -15,48 +15,6 @@
       ],
       "link": "https://arxiv.org/abs/2612.50949v1",
       "published": "2026-12-31T17:24:30Z"
-    },
-    {
-      "title": "The AdS$_3$ Mixed-Flux Quantum Spectral Curve",
-      "authors": [
-        "Andrea Cavaglià",
-        "Simon Ekhammar",
-        "Nikolay Gromov",
-        "Nicolò Primi",
-        "Bogdan Stefański",
-        "Charles Thull"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.49092v1",
-      "published": "2026-12-30T18:44:03Z"
-    },
-    {
-      "title": "UNICA: Bootstrapping Feynman Integrals from Differential Equations",
-      "authors": [
-        "Johannes M. Henn"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-th"
-      ],
-      "link": "https://arxiv.org/abs/2612.49138v1",
-      "published": "2026-12-30T18:56:38Z"
-    },
-    {
-      "title": "Lepton Number Violation in the Type-II Seesaw Model at a Muon Collider",
-      "authors": [
-        "K. S. Babu",
-        "Rahool Kumar Barman",
-        "Dorival Gonçalves"
-      ],
-      "categories": [
-        "hep-ph",
-        "hep-ex"
-      ],
-      "link": "https://arxiv.org/abs/2612.48922v1",
-      "published": "2026-12-30T17:29:06Z"
     },
     {
       "title": "Type D accelerating Taub-NUT spacetimes dressed with conformal scalar fields",
